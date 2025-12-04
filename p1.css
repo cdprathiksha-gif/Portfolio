@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f7ff;
+  color: #222;
+}
+
+.header {
+  text-align: center;
+  padding: 30px;
+  background: #2a4cff;
+  color: #fff;
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 10px;
+  background: #fff;
+  color: #2a4cff;
+  font-size: 40px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.name {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.role {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.contact p {
+  font-size: 14px;
+}
+
+.container {
+  max-width: 850px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+section {
+  margin-bottom: 22px;
+}
+
+section h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #2a4cff;
+  border-left: 6px solid #2a4cff;
+  padding-left: 6px;
+}
+
+section ul {
+  margin-left: 20px;
+  list-style: square;
+  font-size: 15px;
+}
+
+.skills span {
+  display: inline-block;
+  background: #2a4cff;
+  color: #fff;
+  padding: 6px 10px;
+  margin: 6px 8px 0 0;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.download-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  margin-top: 10px;
+  background: #2a4cff;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background: #1c36c2;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  margin: 15px;
+  color: #666;
+}
